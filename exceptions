@@ -1,0 +1,4 @@
+<script>start("/Users/SaiM/se-lab-anant-and-sai/testcases/exceptions/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("hazard","hazard",1,1888,"1.8 kB",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("pipeminus","pipeminus",1,2080,"2.0 kB",1754420594,"8/5/25, 2:03:14 PM");</script>

@@ -1,0 +1,5 @@
+<script>start("/Users/SaiM/se-lab-anant-and-sai/testcases/alu/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("hazard","hazard",1,2752,"2.7 kB",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("pipeminus","pipeminus",1,928,"928 B",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("print_pipeminus","print_pipeminus",1,1120,"1.1 kB",1754420594,"8/5/25, 2:03:14 PM");</script>

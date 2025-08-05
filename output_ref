@@ -1,0 +1,315 @@
+Welcome to the C S 429 System Emulator
+
+Author: [1m[31mReference Implementation[0m
+Run begun at Wed Apr 23 18:02:45 2025
+
+
+
+Pipeline state at end of cycle 0:
+F: ADRP  [PC, insn_bits] = [0040014C,  90000080], seq_succ_PC: 0x0, pred_PC: 0x40014C, adrp_val: 0x400000, status: AOK
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: BUB
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PLUS_OP, status: BUB
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: BUB
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: BUB
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 1:
+F: NOP   [PC, insn_bits] = [00400150,  D503201F], seq_succ_PC: 0x400150, pred_PC: 0x400150, adrp_val: 0x0, status: AOK
+D: ADRP  [val_a, val_b, imm] = [0x400000, 0x0, 0x10000], alu_op: PLUS_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, true]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: BUB
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: BUB
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: BUB
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 2:
+F: NOP   [PC, insn_bits] = [00400154,  D503201F], seq_succ_PC: 0x400154, pred_PC: 0x400154, adrp_val: 0x0, status: AOK
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: ADRP  [val_ex, a, b, imm, hw] = [0x410000, 0x400000, 0x0, 0x10000, 0x0], alu_op: PLUS_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: BUB
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: BUB
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 3:
+F: NOP   [PC, insn_bits] = [00400158,  D503201F], seq_succ_PC: 0x400158, pred_PC: 0x400158, adrp_val: 0x0, status: AOK
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: ADRP  [val_ex, val_b, val_mem] = [0x410000, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: BUB
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 4:
+F: ADD   [PC, insn_bits] = [0040015C,  91060000], seq_succ_PC: 0x40015C, pred_PC: 0x40015C, adrp_val: 0x0, status: AOK
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: ADRP  [dst, val_ex, val_mem] = [X0, 0x410000, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, true], W_wval: 0x410000
+
+
+
+Pipeline state at end of cycle 5:
+F: NOP   [PC, insn_bits] = [00400160,  D503201F], seq_succ_PC: 0x400160, pred_PC: 0x400160, adrp_val: 0x0, status: AOK
+D: ADD   [val_a, val_b, imm] = [0x410000, 0x0, 0x180], alu_op: PLUS_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, true]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 6:
+F: NOP   [PC, insn_bits] = [00400164,  D503201F], seq_succ_PC: 0x400164, pred_PC: 0x400164, adrp_val: 0x0, status: AOK
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: ADD   [val_ex, a, b, imm, hw] = [0x410180, 0x410000, 0x0, 0x180, 0x0], alu_op: PLUS_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 7:
+F: NOP   [PC, insn_bits] = [00400168,  D503201F], seq_succ_PC: 0x400168, pred_PC: 0x400168, adrp_val: 0x0, status: AOK
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: ADD   [val_ex, val_b, val_mem] = [0x410180, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 8:
+F: LDUR  [PC, insn_bits] = [0040016C,  F8400001], seq_succ_PC: 0x40016C, pred_PC: 0x40016C, adrp_val: 0x0, status: AOK
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: ADD   [dst, val_ex, val_mem] = [X0, 0x410180, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, true], W_wval: 0x410180
+
+
+
+Pipeline state at end of cycle 9:
+F: LDUR  [PC, insn_bits] = [00400170,  F8408002], seq_succ_PC: 0x400170, pred_PC: 0x400170, adrp_val: 0x0, status: AOK
+D: LDUR  [val_a, val_b, imm] = [0x410180, 0x0, 0x0], alu_op: PLUS_OP, cond: N/A, dst: X1, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 10:
+F: LDUR  [PC, insn_bits] = [00400174,  F8410003], seq_succ_PC: 0x400174, pred_PC: 0x400174, adrp_val: 0x0, status: AOK
+D: LDUR  [val_a, val_b, imm] = [0x410180, 0x0, 0x8], alu_op: PLUS_OP, cond: N/A, dst: X2, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true]
+X: LDUR  [val_ex, a, b, imm, hw] = [0x410180, 0x410180, 0x0, 0x0, 0x0], alu_op: PLUS_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 11:
+F: LDUR  [PC, insn_bits] = [00400178,  F8418004], seq_succ_PC: 0x400178, pred_PC: 0x400178, adrp_val: 0x0, status: AOK
+D: LDUR  [val_a, val_b, imm] = [0x410180, 0x0, 0x10], alu_op: PLUS_OP, cond: N/A, dst: X3, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true]
+X: LDUR  [val_ex, a, b, imm, hw] = [0x410188, 0x410180, 0x0, 0x8, 0x0], alu_op: PLUS_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: LDUR  [val_ex, val_b, val_mem] = [0x410180, 0x0, 0x64], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 12:
+F: RET   [PC, insn_bits] = [0040017C,  D65F03C0], seq_succ_PC: 0x40017C, pred_PC: 0x40017C, adrp_val: 0x0, status: AOK
+D: LDUR  [val_a, val_b, imm] = [0x410180, 0x0, 0x18], alu_op: PLUS_OP, cond: N/A, dst: X4, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true]
+X: LDUR  [val_ex, a, b, imm, hw] = [0x410190, 0x410180, 0x0, 0x10, 0x0], alu_op: PLUS_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: LDUR  [val_ex, val_b, val_mem] = [0x410188, 0x0, 0xC8], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+W: LDUR  [dst, val_ex, val_mem] = [X1, 0x0, 0x64], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true], W_wval: 0x64
+
+
+
+Pipeline state at end of cycle 13:
+F: ERR   [PC, insn_bits] = [00400180,  00000000], seq_succ_PC: 0x400180, pred_PC: 0x400180, adrp_val: 0x0, status: INS
+D: RET   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: AOK
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: LDUR  [val_ex, a, b, imm, hw] = [0x410198, 0x410180, 0x0, 0x18, 0x0], alu_op: PLUS_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: LDUR  [val_ex, val_b, val_mem] = [0x410190, 0x0, 0x12C], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+W: LDUR  [dst, val_ex, val_mem] = [X2, 0x0, 0xC8], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true], W_wval: 0xc8
+
+
+
+Pipeline state at end of cycle 14:
+F: HLT   [PC, insn_bits] = [00400180,  D4400000], seq_succ_PC: 0x400180, pred_PC: 0x400180, adrp_val: 0x0, status: HLT
+D: NOP   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: BUB
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: RET   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: AOK
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: LDUR  [val_ex, val_b, val_mem] = [0x410198, 0x0, 0x190], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [true , false]
+W: LDUR  [dst, val_ex, val_mem] = [X3, 0x0, 0x12C], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true], W_wval: 0x12c
+
+
+
+Pipeline state at end of cycle 15:
+F: HLT   [PC, insn_bits] = [00400180,  D4400000], seq_succ_PC: 0x400180, pred_PC: 0x400180, adrp_val: 0x0, status: HLT
+D: HLT   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: HLT
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: NOP   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: BUB
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: RET   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: AOK
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: LDUR  [dst, val_ex, val_mem] = [X4, 0x0, 0x190], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, true , true], W_wval: 0x190
+
+
+
+Pipeline state at end of cycle 16:
+F: HLT   [PC, insn_bits] = [00400180,  D4400000], seq_succ_PC: 0x400180, pred_PC: 0x400180, adrp_val: 0x0, status: HLT
+D: HLT   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: HLT
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: HLT   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: HLT
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: NOP   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: BUB
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: RET   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: AOK
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 17:
+F: HLT   [PC, insn_bits] = [00400180,  D4400000], seq_succ_PC: 0x400180, pred_PC: 0x400180, adrp_val: 0x0, status: HLT
+D: HLT   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: HLT
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: HLT   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: HLT
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: HLT   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: HLT
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: NOP   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: BUB
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+
+Pipeline state at end of cycle 18:
+F: HLT   [PC, insn_bits] = [00400180,  D4400000], seq_succ_PC: 0x400180, pred_PC: 0x400180, adrp_val: 0x0, status: HLT
+D: HLT   [val_a, val_b, imm] = [0x0, 0x0, 0x0], alu_op: PASS_A_OP, cond: N/A, dst: X0, status: HLT
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false]
+X: HLT   [val_ex, a, b, imm, hw] = [0x0, 0x0, 0x0, 0x0, 0x0], alu_op: PASS_A_OP, status: HLT
+	 X_condval: true
+	 X_sigs: [valb_sel, set_flags] = [false, false]
+M: HLT   [val_ex, val_b, val_mem] = [0x0, 0x0, 0x0], status: HLT
+	 M_sigs: [dmem_read, dmem_write] = [false, false]
+W: HLT   [dst, val_ex, val_mem] = [X0, 0x0, 0x0], status: HLT
+	 W_sigs: [dst_sel, wval_sel, w_enable] = [false, false, false], W_wval: 0x0
+
+
+Run ended at Wed Apr 23 18:02:45 2025
+
+[1mGoodbye!
+
+[0m

@@ -1,0 +1,7 @@
+<script>start("/Users/SaiM/se-lab-anant-and-sai/testcases/cache/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("dave.trace","dave.trace",0,41,"41 B",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("long.trace","long.trace",0,4019815,"3.8 MB",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("trans.trace","trans.trace",0,8528,"8.3 kB",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("yi.trace","yi.trace",0,58,"58 B",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("yi2.trace","yi2.trace",0,112,"112 B",1754420594,"8/5/25, 2:03:14 PM");</script>

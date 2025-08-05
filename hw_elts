@@ -1,0 +1,5 @@
+<script>start("/Users/SaiM/se-lab-anant-and-sai/testcases/hw_elts/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("alu_hw.tb","alu_hw.tb",0,67976,"66.4 kB",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("ec_hw.tb","ec_hw.tb",0,16016,"15.6 kB",1754420594,"8/5/25, 2:03:14 PM");</script>
+<script>addRow("regfile_hw.tb","regfile_hw.tb",0,18736,"18.3 kB",1754420594,"8/5/25, 2:03:14 PM");</script>
